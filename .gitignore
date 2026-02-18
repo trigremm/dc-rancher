@@ -1,4 +1,5 @@
 .docker_volumes/
+k3svolume/
 
 .env
 .idea/
